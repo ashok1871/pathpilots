@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PathPilot - Career Guidance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">🚀 PathPilot</a>
+            <nav class="desktop-nav">
+                <!-- Simple nav for now -->
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1>Guiding Students Before Confusion Begins</h1>
+            <p>Discover your future career path early, simply, and confidently. No logins, no fees.</p>
+            <a href="#discovery" class="btn btn-primary">Start Exploring</a>
+        </div>
+    </section>
+
+    <!-- Feature 1: Awareness -->
+    <section id="awareness" class="section">
+        <div class="container">
+            <h2>Why start early?</h2>
+            <div class="awareness-grid">
+                <div class="info-card">
+                    <h3>⏳ Avoid The Rush</h3>
+                    <p>Don't wait until Class 12. Knowing early means less stress and better preparation.</p>
+                </div>
+                <div class="info-card">
+                    <h3>💰 Save Money</h3>
+                    <p>Choosing the wrong stream can be expensive. Make the right choice the first time.</p>
+                </div>
+                <div class="info-card">
+                    <h3>🎯 Build Confidence</h3>
+                    <p>When you know where you're going, you can focus on getting there.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature 2: Career Discovery -->
+    <section id="discovery" class="section" style="background: var(--color-surface);">
+        <div class="container">
+            <h2>Explore Careers</h2>
+            <div id="category-filter" class="category-filter">
+                <!-- JS will populate -->
+            </div>
+            <div id="career-grid" class="careers-grid">
+                <!-- JS will populate -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature 3: Quiz -->
+    <section id="quiz" class="section">
+        <div class="container">
+            <div class="quiz-container">
+                <div id="quiz-intro">
+                    <h2>Not sure where to start?</h2>
+                    <p>Take our 30-second interest quiz to find a direction.</p>
+                    <button id="start-quiz-btn" class="btn btn-primary" style="margin-top: 20px;">Start Quiz</button>
+                </div>
+
+                <div id="quiz-questions" style="display: none;">
+                    <div class="progress-bar">
+                        <div id="quiz-progress" class="progress-fill"></div>
+                    </div>
+                    <div id="quiz-question-container"></div>
+                </div>
+
+                <div id="quiz-results" style="display: none;">
+                    <!-- Results -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature 4: Stories -->
+    <section id="stories" class="section" style="background: var(--color-surface);">
+        <div class="container">
+            <h2>Real Stories, Real People</h2>
+            <p>See how others found their path.</p>
+            <div id="stories-scroll" class="stories-scroll">
+                <!-- JS will populate -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature 5: Parent Guidance -->
+    <section id="parents" class="section">
+        <div class="container">
+            <h2>For Parents & Teachers</h2>
+            <p style="margin-bottom: 20px;">How you can support the journey.</p>
+            <div id="parent-guidance-list">
+                <!-- JS will populate -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; Team:1 of MNNIT-KVS COHORT-1 PGT(CS)</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
